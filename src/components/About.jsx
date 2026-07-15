@@ -233,7 +233,7 @@ export default function About() {
           <h3 className="font-display text-2xl md:text-3xl font-semibold text-text mb-6">
             Certifications
           </h3>
-         <div className="grid grid-cols-4 gap-5">
+       <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
             {certifications.map((cert, i) => (
               <CertCard key={cert.title} cert={cert} index={i} />
             ))}

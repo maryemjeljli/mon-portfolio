@@ -16,7 +16,7 @@ function CameraRig({ progressRef }) {
 function CodeWindow() {
   return (
     <Html transform distanceFactor={4} position={[0, 0, 0]} style={{ pointerEvents: 'none' }}>
-      <div className="w-[480px] rounded-xl overflow-hidden border border-accent/30 shadow-2xl shadow-accent/20 bg-[#0d0d14]/90 backdrop-blur">
+     <div className="w-[85vw] max-w-[480px] rounded-xl overflow-hidden border border-accent/30 shadow-2xl shadow-accent/20 bg-[#0d0d14]/90 backdrop-blur">
         <div className="flex items-center gap-2 px-4 py-3 bg-[#13131a] border-b border-white/5">
           <span className="w-3 h-3 rounded-full bg-red-400/80" />
           <span className="w-3 h-3 rounded-full bg-yellow-400/80" />
