@@ -88,6 +88,7 @@ function CertCard({ cert, index }) {
 }
 export default function About() {
   const sectionRef = useRef(null)
+  const heroRef = useRef(null)
   const eduRef = useRef(null)
   const skillsHeadingRef = useRef(null)
   const certRef = useRef(null)
@@ -113,7 +114,7 @@ export default function About() {
       ([entry]) => { if (entry.isIntersecting) setCertVisible(true) },
       { threshold: 0.1 }
     )
-    if (sectionRef.current) obs1.observe(sectionRef.current)
+    if (heroRef.current) obs1.observe(heroRef.current)
     if (eduRef.current) obs2.observe(eduRef.current)
     if (skillsHeadingRef.current) obs3.observe(skillsHeadingRef.current)
     if (certRef.current) obs4.observe(certRef.current)
@@ -132,7 +133,7 @@ export default function About() {
   return (
     <section id="about" ref={sectionRef} className="px-6 md:px-20 py-32">
       <div className="max-w-6xl mx-auto">
-        <div className="grid md:grid-cols-[380px_1fr] gap-16 items-center mb-20">
+        <div ref={heroRef} className="grid md:grid-cols-[380px_1fr] gap-16 items-center mb-20">
           <div className={state('delay-0')}>
             <div className="relative w-full max-w-[380px] aspect-[4/5] mx-auto">
               <div className="absolute -inset-3 rounded-3xl bg-gradient-to-br from-accent/30 to-accent-light/10 blur-2xl" />
