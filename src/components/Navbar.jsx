@@ -29,7 +29,7 @@ export default function Navbar() {
     <nav className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled || menuOpen ? 'bg-bg/70 backdrop-blur-md border-b border-white/5' : 'bg-transparent'}`}>
       <div className="max-w-6xl mx-auto px-6 md:px-10 h-16 flex items-center justify-between">
         <a href="#" className="font-display text-lg font-semibold text-text">
-          Mariem<span className="text-accent">.</span>
+          Mariem Jeljli<span className="text-accent">.</span>
         </a>
 
         <div className="hidden md:flex items-center gap-8">
